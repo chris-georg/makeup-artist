@@ -1,0 +1,429 @@
+/* ---------- GLOBAL STYLES ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  background-color: #fff;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  color: #111;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.btn {
+  display: inline-block;
+  background: #e09da5;
+  color: #fff;
+  padding: 10px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #d47b86;
+}
+
+.btn-outline {
+  display: inline-block;
+  border: 2px solid #e09da5;
+  color: #e09da5;
+  padding: 10px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.btn-outline:hover {
+  background: #e09da5;
+  color: #fff;
+}
+
+/* ---------- HERO SECTION ---------- */
+.hero {
+  position: relative;
+  height: 100vh;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.hero-h2 {
+    color: pink;
+}
+
+/* Video background */
+.hero-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+/* Overlay tint */
+.hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 2;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+  position: relative;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 1.5rem;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Hero text */
+.hero-content {
+  text-align: center;
+  position: relative;
+  z-index: 10;
+  margin-top: auto;
+  margin-bottom: 10%;
+  animation: fadeInUp 1.5s ease;
+}
+
+.hero-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+/* Fade-in animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ---------- ABOUT SECTION ---------- */
+.about {
+  padding: 80px 0;
+  background-color: #fff7f8;
+}
+
+.about .container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.about-img {
+  width: 350px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h2 {
+  margin-bottom: 15px;
+  color: #e09da5;
+}
+
+/* ---------- SERVICES SECTION ---------- */
+.services {
+  padding: 80px 0;
+  text-align: center;
+  background: #fffafc;
+}
+
+.services h2 {
+  color: #e09da5;
+  font-size: 2rem;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.services h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #e09da5;
+  margin: 10px auto 0;
+  border-radius: 5px;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 0 20px;
+}
+
+/* Service Card */
+.service-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+  position: relative;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Service Image */
+.service-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  transition: transform 0.4s ease;
+}
+
+.service-card:hover img {
+  transform: scale(1.05);
+}
+
+/* Image Overlay (subtle gradient) */
+.service-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent 65%, rgba(0, 0, 0, 0.03));
+  z-index: 1;
+  border-radius: 15px;
+}
+
+/* Service Text */
+.service-card h3 {
+  color: #111;
+  font-size: 1.25rem;
+  margin: 15px 0 8px;
+}
+
+.service-card p {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0 10px 10px;
+}
+
+.service-card span {
+  display: inline-block;
+  margin-top: 10px;
+  color: #e09da5;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.service-card {
+  opacity: 0;
+  animation: fadeUp 0.8s ease forwards;
+}
+
+@media (max-width: 768px) {
+  .service-card img {
+    height: 180px;
+  }
+
+  .service-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .services h2 {
+    font-size: 1.7rem;
+  }
+}
+
+/* ---------- GALLERY SECTION ---------- */
+.gallery {
+  padding: 80px 0;
+  background: #fff7f8;
+  text-align: center;
+}
+
+.gallery h2 {
+  color: #e09da5;
+  margin-bottom: 40px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- TESTIMONIALS ---------- */
+.testimonials {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.testimonials h2 {
+  color: #e09da5;
+  margin-bottom: 40px;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.testimonial {
+  background: #fff7f8;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.05);
+}
+
+.testimonial p {
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+/* ---------- CONTACT SECTION ---------- */
+.contact {
+  padding: 80px 0;
+  text-align: center;
+  background-color: #fff;
+}
+
+.contact h2 {
+  color: #e09da5;
+  margin-bottom: 15px;
+}
+
+.contact-buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  text-align: center;
+  padding: 25px 10px;
+  background: #111;
+  color: #fff;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* ---------- ANIMATIONS ---------- */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- GLOBAL SCROLL ANIMATIONS ---------- */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.zoom-in {
+  opacity: 0;
+  transform: scale(0.9);
+  transition: all 0.8s ease;
+}
+
+.zoom-in.visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Portfolio (Gallery) Animation */
+.gallery-grid img {
+  opacity: 0;
+  transform: scale(0.9);
+  transition: all 0.8s ease;
+}
+
+.gallery-grid img.visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  nav {
+    padding: 20px 30px;
+  }
+
+  .hero-content h2 {
+    font-size: 2rem;
+  }
+
+  .about .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-img {
+    width: 90%;
+  }
+}
